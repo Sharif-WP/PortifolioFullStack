@@ -1,0 +1,57 @@
+# Personal Portfolio Website
+
+A personal portfolio website developed to showcase my biography, technical skills, educational background, professionalism, and work experience. This project was built as part of a class assignment to demonstrate modern web design practices, responsive layouts, and clean presentation for professional branding.
+
+---
+
+## Table of Contents
+
+- [Project Overview](#project-overview)  
+- [Features](#features)  
+- [Technologies Used](#technologies-used)  
+- [Installation](#installation)  
+- [Usage](#usage)  
+- [Screenshots](#screenshots)  
+- [Contributing](#contributing)  
+- [License](#license)  
+- [Contact](#contact)  
+
+---
+
+## Project Overview
+
+This portfolio website serves as a professional platform to display my personal and academic background, technical skills, and work experience. The project emphasizes:
+
+- Modern, responsive web design.  
+- Clean, minimalistic user interface for professional branding.  
+- Easy navigation and accessibility across devices.  
+
+---
+
+## Features
+
+- **Biography Section:** Introduces who I am and my personal background.  
+- **Technical Skills:** Highlights programming languages, tools, and technologies I am proficient in.  
+- **Education:** Lists academic qualifications and certifications.  
+- **Professional Experience:** Details work experience, projects, and achievements.  
+- **Contact Form:** Allows visitors to reach out via email.  
+- **Responsive Layout:** Fully optimized for mobile, tablet, and desktop screens.  
+- **Modern Design:** Clean typography, structured sections, and smooth navigation.  
+
+---
+
+## Technologies Used
+
+- **Frontend:** HTML5, CSS3, JavaScript  
+- **Frameworks & Libraries:** Bootstrap (for responsive layout)  
+- **Design Tools:** Figma / Adobe XD (if applicable)  
+
+---
+
+## Installation
+
+To run this project locally:
+
+1. Clone the repository:
+   ```bash
+   designed by sharif ssebuguzi the expert Developer in Wordpress and web development
